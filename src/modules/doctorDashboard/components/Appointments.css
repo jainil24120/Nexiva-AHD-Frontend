@@ -1,0 +1,342 @@
+.fd-root .content-box {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.fd-root .appointments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.fd-root .header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* SEARCH BAR */
+.fd-root .search-bar-wrapper {
+  display: flex;
+  align-items: center;
+  position: relative;
+  background: #f8fafc;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 0 12px;
+  height: 42px;
+  min-width: 230px;
+  transition: all 0.25s ease;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+
+.fd-root .search-bar-wrapper:focus-within {
+  border-color: #6366f1;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15), 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.fd-root .search-icon {
+  font-size: 15px;
+  margin-right: 8px;
+  opacity: 0.5;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.fd-root .modern-search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #1e293b;
+  min-width: 0;
+}
+
+.fd-root .modern-search-input::placeholder {
+  color: #94a3b8;
+}
+
+.fd-root .search-clear-btn {
+  background: #e2e8f0;
+  border: none;
+  color: #64748b;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 6px;
+  flex-shrink: 0;
+  transition: background 0.2s;
+  line-height: 1;
+  padding: 0;
+}
+
+.fd-root .search-clear-btn:hover {
+  background: #cbd5e1;
+  color: #1e293b;
+}
+
+.fd-root .create-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.fd-root .create-btn:hover {
+  background: #1d4ed8;
+}
+
+/* MODAL */
+.fd-root .modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.fd-root .modal-card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.fd-root .modal-card h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.25rem;
+  color: #1e293b;
+}
+
+/* FORM */
+.fd-root .form-group {
+  margin-bottom: 15px;
+}
+
+.fd-root .form-group label {
+  display: block;
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 5px;
+}
+
+.fd-root .form-group input,
+.fd-root .form-group select,
+.fd-root .form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* SEARCH FIELD */
+.fd-root .search-field {
+  display: flex;
+  gap: 10px;
+}
+
+.fd-root .search-field input {
+  flex: 1;
+}
+
+.fd-root .search-field button {
+  background: #1e293b;
+  color: white;
+  border: none;
+  padding: 0 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* INFO */
+.fd-root .patient-info-box {
+  background: #f8fafc;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #e2e8f0;
+}
+
+.fd-root .info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.fd-root .info-item .label {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.fd-root .info-item .value {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+/* ACTIONS */
+.fd-root .modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.fd-root .cancel-btn {
+  padding: 10px 20px;
+  background: #f1f5f9;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.fd-root .save-btn {
+  padding: 10px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.fd-root .save-btn:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.fd-root .start-visit-btn {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.fd-root .start-visit-btn:hover {
+  background: #059669;
+}
+
+/* PATIENT CELL */
+.fd-root .patient-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  line-height: 1.2;
+}
+
+.fd-root .patient-cell .name {
+  font-weight: 600;
+  color: #2563eb;
+  font-size: 14px;
+}
+
+.fd-root .patient-cell .p-id {
+  font-size: 11px;
+  color: #94a3b8;
+  font-weight: 500;
+}
+/* 🔥 TABLE HEADER IMPROVE */
+.fd-root .table-card thead {
+  background: #f1f5f9;
+}
+
+.fd-root .table-card th {
+  font-weight: 600;
+  color: #374151;
+}
+
+/* ROW HOVER */
+.fd-root .table-card tr:hover {
+  background: #f9fafb;
+}
+
+/* 🔥 STATUS BADGES */
+.fd-root .status-badge {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.fd-root .status-badge.waiting {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.fd-root .status-badge.visited {
+  background: #bbf7d0;
+  color: #166534;
+}
+
+.fd-root .status-badge.in-progress {
+  background: #bfdbfe;
+  color: #1e40af;
+}
+
+/* 🔥 REFRESH BUTTON SAME AS HOSPITAL */
+.fd-root .modern-refresh-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: none;
+  background: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.fd-root .modern-refresh-btn:hover {
+  background: #e2e8f0;
+}
+
+.fd-root .refresh-icon {
+  font-size: 18px;
+  display: inline-block;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.fd-root .modern-refresh-btn.refreshing .refresh-icon {
+  animation: spin 0.8s linear infinite;
+}
+
+/* 🔥 CONTENT BOX TUNE */
+.fd-root .content-box {
+  padding: 24px;
+  border-radius: 14px;
+}

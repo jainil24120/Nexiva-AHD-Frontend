@@ -1,0 +1,60 @@
+.fd-root .content-box {
+  background: #f5f6fa;
+  padding: 30px;
+  border-radius: 14px;
+  margin: 30px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.fd-root .sub-text {
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.fd-root .back-btn {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.fd-root .patient-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.fd-root .section-title {
+  margin-bottom: 10px;
+}
+
+/* ✅ GLOBAL TAGS FIXED */
+.fd-root table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.fd-root th {
+  background: #eef1f6;
+  padding: 12px;
+  text-align: left;
+}
+
+.fd-root td {
+  padding: 12px;
+  border-top: 1px solid #eee;
+}
+
+.fd-root tr:hover {
+  background: #f9fafc;
+}

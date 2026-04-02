@@ -1,0 +1,224 @@
+/* ============================= */
+/*        DASHBOARD ROOT        */
+/* ============================= */
+
+.dashboard-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+  padding-bottom: 50px;
+}
+
+/* ============================= */
+/*          HEADINGS            */
+/* ============================= */
+
+.dashboard-wrapper h2 {
+  font-size: 22px;
+  font-weight: 600;
+  position: relative;
+  margin-bottom: 5px;
+}
+
+.dashboard-wrapper h2::after {
+  content: "";
+  width: 30px;
+  height: 3px;
+  background: linear-gradient(90deg, #1ec8e8, #00ffa3);
+  display: block;
+  margin-top: 6px;
+  border-radius: 10px;
+}
+
+/* ============================= */
+/*          KPI GRID            */
+/* ============================= */
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+/* ============================= */
+/*          KPI CARD            */
+/* ============================= */
+
+.kpi-card {
+  background: linear-gradient(145deg, rgba(15, 42, 51, 0.9), rgba(12, 37, 48, 0.8));
+  backdrop-filter: blur(16px);
+  padding: 24px;
+  border-radius: 18px;
+  border: 1px solid rgba(30, 200, 232, 0.15);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* subtle glow */
+.kpi-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top left, rgba(30,200,232,0.15), transparent);
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.kpi-card:hover::before {
+  opacity: 1;
+}
+
+.kpi-card:hover {
+  transform: translateY(-6px) scale(1.01);
+  border-color: rgba(30, 200, 232, 0.4);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* ============================= */
+/*          KPI TOP             */
+/* ============================= */
+
+.kpi-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.kpi-top span {
+  font-size: 20px;
+  opacity: 1;
+}
+
+.kpi-top h3 {
+  font-size: 35px;
+  color: #1ec8e8;
+  font-weight: 700;
+}
+
+/* label */
+.kpi-card p {
+  margin-top: 10px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* ============================= */
+/*          COLORS              */
+/* ============================= */
+
+.kpi-card.blue { border-left: 5px solid #1ec8e8; }
+.kpi-card.green { border-left: 5px solid #00ffa3; }
+.kpi-card.orange { border-left: 5px solid #ffb84d; }
+.kpi-card.purple { border-left: 5px solid #a855f7; }
+
+/* ============================= */
+/*        COMMAND CENTER        */
+/* ============================= */
+
+.command-center {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+}
+
+/* ============================= */
+/*         PANELS STYLE         */
+/* ============================= */
+
+.timeline-panel,
+.performance-panel {
+  background: linear-gradient(145deg, rgba(15, 42, 51, 0.9), rgba(12, 37, 48, 0.85));
+  padding: 25px;
+  border-radius: 18px;
+  border: 1px solid rgba(30, 200, 232, 0.12);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+  transition: 0.3s;
+}
+
+.timeline-panel:hover,
+.performance-panel:hover {
+  transform: translateY(-4px);
+}
+
+/* ============================= */
+/*           TIMELINE           */
+/* ============================= */
+
+.timeline-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  transition: 0.2s;
+}
+
+.timeline-item:hover {
+  transform: translateX(6px);
+}
+
+.timeline-dot {
+  width: 9px;
+  height: 9px;
+  background: #00e0ff;
+  border-radius: 50%;
+  margin-top: 6px;
+  margin-left: 8px;
+  box-shadow: 0 0 10px #00e0ff;
+}
+
+/* ============================= */
+/*        PERFORMANCE           */
+/* ============================= */
+
+.metric {
+  margin-bottom: 20px;
+}
+
+.metric p {
+  margin-bottom: 6px;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+/* progress */
+.progress-bar {
+  height: 8px;
+  background: rgba(28, 58, 68, 0.7);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar div {
+  height: 100%;
+  background: linear-gradient(90deg, #00e0ff, #00ffa3);
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 255, 163, 0.5);
+  transition: width 0.4s ease;
+}
+
+/* status */
+.status-active {
+  color: #00ffa3;
+  font-weight: 600;
+}
+
+/* ============================= */
+/*          RESPONSIVE          */
+/* ============================= */
+
+@media (max-width: 1024px) {
+  .command-center {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .kpi-card {
+    padding: 18px;
+  }
+
+  .kpi-top h3 {
+    font-size: 24px;
+  }
+}

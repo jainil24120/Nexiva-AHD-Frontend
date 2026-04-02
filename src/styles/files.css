@@ -1,0 +1,64 @@
+/* ============================= */
+/*          WRAPPER             */
+/* ============================= */
+
+.files-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* ============================= */
+/*           HEADING            */
+/* ============================= */
+
+.files-wrapper h2 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* ============================= */
+/*            TABLE             */
+/* ============================= */
+
+.files-table-wrapper {
+  overflow-x: auto;
+}
+
+.files-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.files-table th,
+.files-table td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.files-table th {
+  background: rgba(255,255,255,0.05);
+  font-weight: 600;
+}
+
+.files-table tr:hover {
+  background: rgba(30,200,232,0.08);
+}
+/* ===== SEARCH BAR ===== */
+
+.files-search-bar {
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.files-search {
+  padding: 8px 12px;
+  border-radius: 8px;
+  /* border: 1px solid #ccc; */
+  width: 100%;
+  font-size: 16px;
+}
+

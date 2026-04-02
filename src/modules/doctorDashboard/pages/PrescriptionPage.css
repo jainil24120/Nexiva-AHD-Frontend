@@ -1,0 +1,98 @@
+.fd-root .prescription-container {
+  padding: 24px 30px;
+  background: #eef2f6;
+  min-height: 100vh;
+  font-family: Inter, sans-serif;
+}
+
+.fd-root .top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.fd-root .page-title {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.fd-root .back-btn {
+  background: #0c5af6;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.fd-root .save-btn {
+  background: #22c55e;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+}
+
+.fd-root .form-box {
+  background: #f7f7f7;
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  border: 1px solid #e5e7eb;
+}
+
+.fd-root .store-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.fd-root .form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.fd-root .form-grid input,
+.fd-root .form-grid select,
+.fd-root .form-grid textarea {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+.fd-root .form-grid textarea {
+  grid-column: span 3;
+  resize: none;
+  height: 50px;
+}
+
+.fd-root .add-btn {
+  margin-top: 12px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+
+/* 🔥 TABLE FIX */
+.fd-root .table-box table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.fd-root .table-box th {
+  background: #e5e7eb;
+  text-align: left;
+  padding: 10px;
+}
+
+.fd-root .table-box td {
+  padding: 10px;
+  border-top: 1px solid #e5e7eb;
+}

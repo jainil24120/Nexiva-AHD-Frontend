@@ -1,0 +1,202 @@
+/* ============================= */
+/*        ROOT WRAPPER          */
+/* ============================= */
+
+.visits-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.visits-wrapper h2 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* ============================= */
+/*           DATE FILTER        */
+/* ============================= */
+
+.date-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 200px;
+}
+
+.date-filter input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255,255,255,0.08);
+  color: white;
+  outline: none;
+  font-size: 16px;
+}
+
+/* ============================= */
+/*             FORM             */
+/* ============================= */
+
+.visits-form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.visits-form input,
+.visits-form select {
+  flex: 1 1 0;
+  min-width: 160px;
+  max-width: 250px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255,255,255,0.08);
+  color: white;
+  outline: none;
+  font-size: 14px;
+}
+
+.visits-form select option {
+  background: #0f2a33;
+  color: white;
+}
+
+.visits-form input::placeholder {
+  color: rgba(255,255,255,0.5);
+}
+
+/* Reason autocomplete wrapper */
+.reason-autocomplete {
+  flex: 1 1 0;
+  min-width: 160px;
+  max-width: 250px;
+  position: relative;
+}
+
+.reason-autocomplete input {
+  width: 100%;
+  max-width: 100%;
+}
+
+.reason-suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  max-height: 200px;
+  overflow-y: auto;
+  background: #0f2a33;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 8px;
+  margin-top: 4px;
+  z-index: 50;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+}
+
+.reason-suggestions li {
+  list-style: none;
+  padding: 8px 12px;
+  font-size: 13px;
+  color: #cfd8dc;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.reason-suggestions li:hover,
+.reason-suggestions li.active {
+  background: rgba(30,200,232,0.15);
+  color: white;
+}
+
+.visits-add-btn {
+  padding: 12px 22px;
+  border-radius: 10px;
+  border: none;
+  background: #1ec8e8;
+  color: #071a22;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.visits-add-btn:hover {
+  background: #14b2cc;
+  transform: translateY(-2px);
+}
+
+/* ============================= */
+/*             TABLE            */
+/* ============================= */
+
+.visits-table-wrapper {
+  overflow-x: auto;
+}
+
+.visits-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.visits-table th,
+.visits-table td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.visits-table th {
+  background: rgba(255,255,255,0.05);
+  font-weight: 600;
+}
+
+.visits-table tr:hover {
+  background: rgba(30,200,232,0.08);
+}
+
+/* ============================= */
+/*        STATUS DROPDOWN       */
+/* ============================= */
+
+.status-select {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-weight: 600;
+  appearance: none;
+
+  /* 🔥 IMPORTANT FIX */
+  color: #071a22;
+}
+
+/* Pending */
+
+.status-pending {
+  background: #ffb300;
+  color: #071a22;
+}
+
+/* In Process */
+
+.status-process {
+  background: #29b6f6;
+  color: #071a22;
+}
+
+/* Completed */
+
+.status-complete {
+  background: #00c853;
+  color: #071a22;
+}
+
+/* Dropdown options list */
+
+.status-select option {
+  background: #0f2a33;
+  color: white;
+}

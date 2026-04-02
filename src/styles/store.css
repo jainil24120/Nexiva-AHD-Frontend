@@ -1,0 +1,253 @@
+/* ============================= */
+/*          WRAPPER             */
+/* ============================= */
+
+.store-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* ============================= */
+/*        ADD BUTTON            */
+/* ============================= */
+
+.store-add-btn {
+  padding: 10px 22px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #1ec8e8, #0ea5c6);
+  color: #071a22;
+  font-weight: 700;
+  font-size: 14px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.store-add-btn:hover {
+  background: linear-gradient(135deg, #14b2cc, #0d8fa3);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(30, 200, 232, 0.3);
+}
+
+/* ============================= */
+/*           TABLE              */
+/* ============================= */
+
+.store-table-wrapper {
+  overflow-x: auto;
+}
+
+.store-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.store-table th,
+.store-table td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.store-table th {
+  background: rgba(255, 255, 255, 0.05);
+  font-weight: 600;
+}
+
+.store-table tr:hover {
+  background: rgba(30, 200, 232, 0.08);
+}
+
+.store-empty {
+  text-align: center;
+  padding: 20px;
+  opacity: 0.7;
+}
+
+/* ============================= */
+/*           STATUS             */
+/* ============================= */
+
+.status-expired {
+  color: #ff4d4d;
+  font-weight: 600;
+}
+
+.status-low {
+  color: orange;
+  font-weight: 600;
+}
+
+.status-available {
+  color: #00ff9c;
+  font-weight: 600;
+}
+
+/* ============================= */
+/*          BUTTONS             */
+/* ============================= */
+
+.store-delete-btn {
+  padding: 7px 14px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(239, 68, 68, 0.15);
+  color: #f87171;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: inherit;
+  transition: all 0.2s;
+}
+
+.store-delete-btn:hover {
+  background: rgba(239, 68, 68, 0.25);
+  color: #ef4444;
+}
+
+.store-primary-btn {
+  padding: 12px;
+  width: 100%;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #00ffa3, #00d98c);
+  color: #071a22;
+  font-weight: 700;
+  font-size: 14px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: block;
+  text-align: center;
+}
+
+.store-primary-btn:hover {
+  background: linear-gradient(135deg, #00d98c, #00b876);
+  transform: translateY(-1px);
+}
+
+.store-cancel-btn {
+  padding: 12px;
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: transparent;
+  color: #94a3b8;
+  font-weight: 600;
+  font-size: 14px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: block;
+  text-align: center;
+}
+
+.store-cancel-btn:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: #f87171;
+  border-color: rgba(239, 68, 68, 0.3);
+}
+
+/* ============================= */
+/*       STORE MODAL FIX        */
+/* ============================= */
+
+.store-modal input,
+.store-modal select {
+  width: 100%;
+  height: 50px;
+  padding: 0 16px;
+
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+
+  background-color: #f3f4f6;
+  color: #111827;
+
+  font-size: 14px;
+  outline: none;
+
+  box-sizing: border-box;
+}
+
+/* focus */
+.store-modal input:focus,
+.store-modal select:focus {
+  border-color: #1ec8e8;
+  box-shadow: 0 0 0 2px rgba(30, 200, 232, 0.15);
+}
+
+/* placeholder */
+.store-modal input::placeholder {
+  color: #6b7280;
+}
+
+/* select text */
+.store-modal select {
+  color: #111827;
+}
+
+/* placeholder style for select */
+.store-modal select:invalid {
+  color: #6b7280;
+}
+
+/* dropdown options */
+.store-modal select option {
+  color: #111827;
+  background: #fff;
+}
+
+/* ============================= */
+/*           SEARCH             */
+/* ============================= */
+
+.store-search-bar {
+  margin: 14px 0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.store-search {
+  padding: 12px 16px;
+  border-radius: 10px;
+  width: 100%;
+  font-size: 14px;
+  font-family: inherit;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: white;
+  outline: none;
+}
+
+.store-search:focus {
+  border-color: rgba(30, 200, 232, 0.4);
+  box-shadow: 0 0 0 2px rgba(30, 200, 232, 0.1);
+}
+
+.store-search::placeholder {
+  color: #64748b;
+}
+
+
+.store-modal select {
+  color: black !important;   /* 🔥 FORCE TEXT VISIBLE */
+  
+}
+
+.store-modal select {
+  border: 1px solid #d1d5db !important;   /* 🔥 force border */
+  background-color: #ffffff !important;   /* same as inputs */
+  border-radius: 12px;
+  color: black;
+}
+.store-modal select {
+  padding: 12px 16px;
+  
+}

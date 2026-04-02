@@ -1,0 +1,30 @@
+.fd-root .prescription-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.fd-root .pres-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.fd-root .pres-table th,
+.fd-root .pres-table td {
+  border: 1px solid #eee;
+  padding: 8px;
+}
+
+.fd-root .add-btn {
+  background: #22c55e;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* optional hover for better UX */
+.fd-root .add-btn:hover {
+  opacity: 0.9;
+}

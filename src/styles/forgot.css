@@ -1,0 +1,150 @@
+
+ .forgot-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0A1A22, #123441);
+}
+
+.forgot-card {
+  width: 400px;
+  padding: 40px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(25px);
+  box-shadow: 0 20px 60px rgba(0, 200, 255, 0.3);
+}
+
+.logo-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  
+}
+.logo-wrapper img,
+.logo-wrapper svg {
+    border-radius: 25%;
+}
+.forgot-card h2 {
+  text-align: center;
+  color: #00E5FF;
+  margin-bottom: 20px;
+}
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+}
+
+.forgot-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+.otp-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #00E5FF;
+  font-weight: bold;
+  cursor: pointer;
+}
+/* OTP Row Layout */
+.otp-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+/* OTP Box */
+.otp-input {
+  width: 55px;
+  height: 55px;
+  text-align: center;
+  font-size: 22px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255,255,255,0.08);
+  color: white;
+  outline: none;
+  transition: 0.2s;
+}
+
+.otp-input:focus {
+  border: 1px solid #1ec8e8;
+  box-shadow: 0 0 8px rgba(30,200,232,0.6);
+}
+
+.forgot-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255,255,255,0.08);
+  color: white;
+  outline: none;
+}
+
+.otp-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #1ec8e8;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.otp-btn:hover {
+  opacity: 0.9;
+}
+
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255,255,255,0.08);
+  color: white;
+  outline: none;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.error-text {
+  color: #ff4d4d;
+  font-size: 12px;
+  margin-top: -8px;
+  margin-bottom: 8px;
+}
+.eye-svg {
+    width: 20px;
+    height: 20px;
+    display: block;
+}

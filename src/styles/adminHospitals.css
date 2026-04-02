@@ -1,0 +1,166 @@
+.admin-main{
+margin-left:240px;
+padding:30px;
+background:linear-gradient(135deg,#f8fafc,#eef2ff);
+min-height:100vh;
+}
+
+/* TITLE */
+.admin-main h1{
+font-size:26px;
+font-weight:700;
+margin-bottom:20px;
+}
+
+/* 🔍 SEARCH (MATCH WITH REQUEST PAGE) */
+.hospital-search{
+ padding: 12px 16px;
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+  transition: 0.3s;
+  color: black;
+}
+
+.hospital-search:focus{
+  transform: scale(1.001);
+}
+
+/* ================= TABLE WRAPPER ================= */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+/* ================= TABLE ================= */
+.hospital-table {
+  width: 100%;
+  border-collapse: collapse; /* 🔥 IMPORTANT FIX */
+}
+
+/* ================= HEADER ================= */
+.hospital-table thead tr {
+  background: transparent;
+}
+
+.hospital-table th {
+  text-align: left;
+  padding: 14px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+}
+
+/* ================= ROW ================= */
+.hospital-table tbody tr {
+  background: white;
+  transition: 0.25s ease;
+  border-radius: 12px;
+}
+
+/* ================= CELL ================= */
+.hospital-table td {
+  padding: 16px 18px;
+  border-top: 1px solid #f1f5f9;
+}
+
+/* 🔥 HOVER */
+.hospital-table tbody tr:hover {
+  background: #f8faff;
+}
+
+/* ================= CARD FEEL WITHOUT BREAKING ALIGNMENT ================= */
+.hospital-table tbody tr td:first-child {
+  border-radius: 12px 0 0 12px;
+}
+
+.hospital-table tbody tr td:last-child {
+  border-radius: 0 12px 12px 0;
+}
+
+/* ================= ACCESS ================= */
+.access-select {
+  padding: 7px 12px;
+  border-radius: 10px;
+  border: none;
+  background: #eef2ff;
+}
+
+/* HEADER */
+.hospital-table th{
+padding:16px;
+background:#f1f5f9;
+font-weight:600;
+font-size:14px;
+color:#334155;
+}
+
+/* ROW */
+.hospital-table td{
+padding:16px;
+border-top:1px solid #f1f5f9;
+font-size:14px;
+color:#1e293b;
+}
+
+/* 🔥 SMOOTH HOVER */
+.row-hover{
+transition:0.2s ease;
+}
+
+.row-hover:hover{
+background:#f1f5ff;
+}
+
+/* SELECT */
+.access-select{
+padding:7px 12px;
+border-radius:10px;
+border:none;
+background:#eef2ff;
+font-size:13px;
+cursor:pointer;
+transition:0.2s;
+}
+
+.access-select:hover{
+background:#e0e7ff;
+}
+
+/* EMPTY */
+.no-data{
+text-align:center;
+padding:30px;
+color:#64748b;
+font-weight:500;
+}
+
+/* PAGINATION */
+.pagination{
+margin-top:20px;
+display:flex;
+gap:12px;
+align-items:center;
+}
+
+.pagination button{
+padding:8px 14px;
+border:none;
+border-radius:10px;
+background:linear-gradient(135deg,#6366f1,#4f46e5);
+color:white;
+cursor:pointer;
+transition:0.25s;
+}
+
+.pagination button:hover{
+transform:translateY(-2px);
+box-shadow:0 10px 20px rgba(99,102,241,0.3);
+}
+
+.pagination button:disabled{
+background:#cbd5f5;
+cursor:not-allowed;
+box-shadow:none;
+}

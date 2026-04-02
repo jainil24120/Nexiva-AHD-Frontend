@@ -1,0 +1,642 @@
+/* ================= ROOT ================= */
+
+:root {
+    --primary: #1ec8e8;
+    --secondary: #0fb9d8;
+    --dark-base: #071a22;
+    --dark-section: #0c2530;
+    --text-light: #c9d6dc;
+}
+
+/* ================= GLOBAL ================= */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+.landing {
+    width: 100%;
+    background: var(--dark-base);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 18px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #071a22;
+    border-bottom: 1px solid rgba(30, 200, 232, 0.12);
+    z-index: 1000;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+
+.brand {
+    color: var(--primary);
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.nav-links button {
+    padding: 8px 20px;
+    border-radius: 25px;
+    border: none;
+    font-weight: 600;
+    background: linear-gradient(45deg, var(--primary), var(--secondary));
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-links button:hover {
+    transform: scale(1.05);
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 100vh;
+    padding: 140px 20px 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero-inner {
+    max-width: 850px;
+    z-index: 2;
+}
+
+.hero-inner h1 {
+    font-size: 56px;
+    line-height: 1.2;
+}
+
+.hero-inner span {
+    color: var(--primary);
+}
+
+.hero-inner p {
+    font-size: 18px;
+    margin: 30px 0 40px;
+    color: var(--text-light);
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.hero-buttons button {
+    padding: 16px 50px;
+    min-width: 200px;
+    font-size: 15px;
+    border-radius: 14px;
+    font-weight: 600;
+    border: none;
+    background: linear-gradient(45deg, var(--primary), var(--secondary));
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.hero-buttons button:hover {
+    transform: translateY(-6px);
+}
+
+.hero-glow {
+    position: absolute;
+    width: 700px;
+    height: 700px;
+    background: radial-gradient(circle, rgba(30, 200, 232, 0.25) 0%, transparent 70%);
+    filter: blur(140px);
+    animation: glowFloat 6s ease-in-out infinite alternate;
+}
+
+@keyframes glowFloat {
+    from {
+        transform: translateY(-20px);
+    }
+
+    to {
+        transform: translateY(20px);
+    }
+}
+
+/* ================= SECTION BASE ================= */
+
+.section {
+    padding: 140px 100px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 70px;
+    color: var(--primary);
+}
+
+/* ================= GRID ================= */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.how-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+/* ================= CARDS ================= */
+
+.card {
+    padding: 45px 35px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(30, 200, 232, 0.15);
+    transition: 0.3s ease;
+    min-height: 240px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary);
+    box-shadow: 0 0 25px rgba(30, 200, 232, 0.15);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--text-light);
+}
+
+/* ================= HOW SECTION ================= */
+
+.how-card {
+    padding: 45px 35px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(30, 200, 232, 0.15);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.how-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary);
+    box-shadow: 0 0 25px rgba(30, 200, 232, 0.15);
+}
+
+.how-number {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, var(--primary), var(--secondary));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* ================= PLANS UNIFORM ================= */
+
+.price {
+    font-size: 24px;
+    margin: 18px 0;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+/* Uniform plan cards */
+.grid .card {
+    padding: 50px 40px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+/* Clean hover */
+.grid .card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
+
+/* Remove highlight effect completely */
+.highlight {
+    border: 1px solid rgba(30, 200, 232, 0.15);
+    transform: none;
+    box-shadow: none;
+}
+
+/* Features list */
+.plan-features {
+    margin-top: 20px;
+    padding-left: 18px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--text-light);
+}
+
+.plan-features li {
+    margin-bottom: 8px;
+}
+
+/* Plan button */
+.plan-btn {
+    margin-top: 28px;
+    padding: 14px;
+    border-radius: 14px;
+    border: none;
+    font-weight: 600;
+    background: linear-gradient(45deg, var(--primary), var(--secondary));
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.plan-btn:hover {
+    transform: translateY(-4px);
+}
+
+
+
+/* ================= ABOUT PREMIUM ================= */
+
+.about-wrapper {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+/* Left Side */
+.about-title {
+    font-size: 42px;
+    margin-bottom: 25px;
+    color: var(--primary);
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.about-lead {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: var(--text-light);
+    line-height: 1.8;
+}
+
+/* Paragraph polish */
+.about-left p {
+    line-height: 1.8;
+    margin-bottom: 18px;
+    color: var(--text-light);
+}
+
+/* Stats Section */
+.about-stats {
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.about-stats div {
+    background: rgba(255, 255, 255, 0.04);
+    padding: 20px 25px;
+    border-radius: 16px;
+    border: 1px solid rgba(30, 200, 232, 0.15);
+    transition: 0.3s ease;
+    min-width: 120px;
+}
+
+.about-stats div:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary);
+    box-shadow: 0 15px 30px rgba(30, 200, 232, 0.15);
+}
+
+.about-stats h3 {
+    font-size: 26px;
+    color: var(--primary);
+    margin-bottom: 5px;
+}
+
+.about-stats span {
+    font-size: 13px;
+    color: var(--text-light);
+}
+
+/* Right Side Cards */
+.about-right {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.about-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 28px 30px;
+    border-radius: 20px;
+    border: 1px solid rgba(30, 200, 232, 0.15);
+    transition: all 0.35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* subtle glow overlay */
+.about-card::before {
+    content: "";
+    position: absolute;
+    width: 150%;
+    height: 150%;
+    top: -40%;
+    left: -40%;
+    background: radial-gradient(circle, rgba(30, 200, 232, 0.12), transparent 70%);
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.about-card:hover::before {
+    opacity: 1;
+}
+
+.about-card:hover {
+    transform: translateX(10px);
+    border-color: var(--primary);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.about-card h4 {
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.about-card p {
+    font-size: 14px;
+    color: var(--text-light);
+    line-height: 1.7;
+}
+
+/* ================= CONTACT PREMIUM ================= */
+
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 90px;
+    align-items: center;
+}
+
+/* Left Info Section */
+
+.contact-info h2 {
+    font-size: 40px;
+    margin-bottom: 25px;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.contact-info p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--text-light);
+    margin-bottom: 20px;
+}
+
+.contact-details p {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+/* Form Box Upgrade */
+
+.contact-form-box {
+    padding: 55px;
+    border-radius: 28px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(30, 200, 232, 0.2);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35);
+    transition: 0.4s ease;
+}
+
+.contact-form-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 35px 70px rgba(0, 0, 0, 0.45);
+}
+
+/* Contact Form Inputs */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 16px 18px;
+    border-radius: 14px;
+    border: 1px solid rgba(30, 200, 232, 0.15);
+    background: rgba(255, 255, 255, 0.06);
+    color: white;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* Focus effect */
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 15px rgba(30, 200, 232, 0.3);
+}
+
+/* Submit Button */
+
+.contact-form button {
+    padding: 15px;
+    border-radius: 14px;
+    border: none;
+    font-weight: 600;
+    background: linear-gradient(45deg, var(--primary), var(--secondary));
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 35px rgba(30, 200, 232, 0.3);
+}
+
+.contact-success {
+    margin-top: 15px;
+    padding: 12px 16px;
+    border-radius: 10px;
+    background: rgba(30, 200, 232, 0.15);
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    font-size: 14px;
+    animation: fadeSuccess 0.4s ease;
+}
+
+@keyframes fadeSuccess {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+/* ================= FOOTER CLEAN PREMIUM ================= */
+
+.footer {
+    background: #05151c;
+    padding: 90px 80px 50px;
+    border-top: 1px solid rgba(30, 200, 232, 0.15);
+}
+
+/* Footer Grid */
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 60px;
+}
+
+/* Footer Headings */
+.footer h4 {
+    margin-bottom: 18px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: var(--primary);
+}
+
+/* Footer Text */
+.footer p,
+.footer a {
+    font-size: 14px;
+    color: var(--text-light);
+    margin-bottom: 10px;
+    text-decoration: none;
+    transition: 0.25s ease;
+}
+
+/* Hover effect */
+.footer a:hover {
+    color: var(--primary);
+}
+
+/* Logo + description block */
+.footer-grid div:first-child p {
+    margin-top: 15px;
+    line-height: 1.7;
+    max-width: 250px;
+}
+
+/* Footer bottom */
+.footer-bottom {
+    text-align: center;
+    margin-top: 70px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(30, 200, 232, 0.12);
+    font-size: 13px;
+    color: #8099a5;
+    letter-spacing: 0.5px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1100px) {
+
+    .grid,
+    .how-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-wrapper,
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 30px;
+    }
+
+    .grid,
+    .how-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer {
+        padding: 60px 30px;
+    }
+}
+/* Navbar logo */
+.nav-left img {
+    border-radius: 25%;
+}
+
+/* Footer logo */
+.footer img {
+    border-radius: 25%;
+}

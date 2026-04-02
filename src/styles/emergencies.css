@@ -1,0 +1,165 @@
+/* ============================= */
+/*          WRAPPER             */
+/* ============================= */
+
+.emergency-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* ============================= */
+/*          HEADING             */
+/* ============================= */
+
+.emergency-wrapper h2 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* ============================= */
+/*        ADD BUTTON            */
+/* ============================= */
+
+.emergency-add-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: #1ec8e8;
+  color: #071a22;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.emergency-add-btn:hover {
+  background: #14b2cc;
+}
+
+/* ============================= */
+/*            TABLE             */
+/* ============================= */
+
+.emergency-table-wrapper {
+  overflow-x: auto;
+}
+
+.emergency-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.emergency-table th,
+.emergency-table td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.emergency-table th {
+  background: rgba(255,255,255,0.05);
+  font-weight: 600;
+}
+
+.emergency-table tr:hover {
+  background: rgba(30,200,232,0.08);
+}
+
+/* ============================= */
+/*           MODAL              */
+/* ============================= */
+
+.modal-box {
+  background: linear-gradient(145deg, #0f2a33, #123844);
+  padding: 30px;
+  border-radius: 18px;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 1px solid rgba(30,200,232,0.15);
+}
+
+.modal-box h3 {
+  margin-bottom: 5px;
+}
+
+.modal-box input,
+.modal-box select {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.08);
+  color: white;
+}
+
+.modal-box input:focus,
+.modal-box select:focus {
+  border: 1px solid #1ec8e8;
+}
+
+/* ============================= */
+/*        MODAL BUTTONS         */
+/* ============================= */
+
+.emergency-primary-btn {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #00ffa3;
+  color: #071a22;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.emergency-primary-btn:hover {
+  background: #00d98c;
+}
+
+.emergency-cancel-btn {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #ff4d4d;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.emergency-cancel-btn:hover {
+  background: #ff3333;
+}
+/* ===== SEARCH ===== */
+
+.emergency-search-bar {
+  margin: 14px 0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.emergency-search {
+  padding: 10px 14px;
+  border-radius: 8px;
+  
+  width: 100%;
+  font-size: 16px;
+}
+
+
+/* FINAL WORKING FIX */
+
+.emergency-modal select.emergency-select {
+  border: 1px solid #d1d5db !important;   /* 🔥 strong visible border */
+  background: #ffffff !important;         /* 🔥 light bg like input */
+  color: #111827 !important;
+
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 8px;
+  box-sizing: border-box;
+}

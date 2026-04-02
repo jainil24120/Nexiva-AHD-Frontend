@@ -1,0 +1,221 @@
+.admin-main{
+margin-left:220px;
+padding:30px;
+background:#f5f7fb;
+min-height:100vh;
+}
+
+/* TITLE */
+.admin-main h1{
+font-size:26px;
+font-weight:700;
+margin-bottom:25px;
+color:#111827;
+}
+
+/* CARDS */
+.health-cards{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+margin-bottom:30px;
+}
+
+.health-card{
+flex:1;
+min-width:220px;
+padding:22px;
+border-radius:18px;
+color:white;
+position:relative;
+overflow:hidden;
+cursor:pointer;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.12);
+transition:0.35s;
+}
+
+/* 🔥 FULL COLOR THEMES */
+.health-card.green{
+background:linear-gradient(135deg,#22c55e,#16a34a);
+}
+
+.health-card.blue{
+background:linear-gradient(135deg,#3b82f6,#2563eb);
+}
+
+.health-card.orange{
+background:linear-gradient(135deg,#f59e0b,#d97706);
+}
+
+.health-card.purple{
+background:linear-gradient(135deg,#8b5cf6,#6d28d9);
+}
+
+/* TEXT */
+.health-card p{
+font-size:14px;
+opacity:0.9;
+margin-bottom:8px;
+}
+
+.health-card h3{
+font-size:20px;
+font-weight:700;
+color:white;
+}
+
+/* BADGE */
+.badge{
+display:inline-block;
+margin-top:10px;
+padding:6px 12px;
+border-radius:999px;
+font-size:12px;
+font-weight:600;
+background:rgba(255,255,255,0.2);
+color:white;
+backdrop-filter:blur(6px);
+}
+
+/* 🔥 HOVER EFFECT */
+.health-card:hover{
+transform:translateY(-8px) scale(1.03);
+box-shadow:0 25px 50px rgba(0,0,0,0.2);
+}
+
+/* 🔥 LIGHT GLOW SHAPE */
+.health-card::after{
+content:"";
+position:absolute;
+bottom:-40px;
+right:-40px;
+width:120px;
+height:120px;
+background:rgba(255,255,255,0.2);
+border-radius:50%;
+}
+
+/* 🔥 TOP SHINE */
+.health-card::before{
+content:"";
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:linear-gradient(
+120deg,
+transparent,
+rgba(255,255,255,0.4),
+transparent
+);
+transition:0.5s;
+}
+
+.health-card:hover::before{
+left:100%;
+}
+
+/* LOGS CONTAINER */
+.system-logs{
+background:white;
+padding:25px;
+border-radius:18px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* TITLE */
+.system-logs h3{
+margin-bottom:18px;
+color:#111827;
+font-weight:700;
+}
+
+/* TABLE */
+.system-logs table{
+width:100%;
+border-collapse:separate;
+border-spacing:0 10px; /* 🔥 spacing between rows */
+}
+
+/* HEADER */
+.system-logs th{
+text-align:left;
+padding:12px 16px;
+font-size:16px;
+color:#6b7280;
+}
+
+/* ROW STYLE */
+.system-logs tbody tr{
+background:#f9fafb;
+transition:0.25s;
+}
+
+/* CELLS */
+.system-logs td{
+padding:14px 16px;
+font-size:14px;
+color:#111827;
+}
+
+/* ROUND CORNERS */
+.system-logs tbody tr td:first-child{
+border-radius:10px 0 0 10px;
+}
+
+.system-logs tbody tr td:last-child{
+border-radius:0 10px 10px 0;
+}
+
+/* HOVER */
+.system-logs tbody tr:hover{
+background:#eef2ff;
+transform:scale(1.01);
+}
+
+/* STATUS BADGE */
+.status{
+padding:5px 12px;
+border-radius:999px;
+font-size:12px;
+font-weight:600;
+display:inline-block;
+}
+
+/* STATUS COLORS */
+.status.ok{
+background:#dcfce7;
+color:#16a34a;
+}
+
+.status.warn{
+background:#fef3c7;
+color:#d97706;
+}
+
+.status.error{
+background:#fee2e2;
+color:#dc2626;
+}
+
+/* OPTIONAL ICON BEFORE TEXT */
+.status::before{
+content:"● ";
+font-size:10px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.system-logs table{
+font-size:12px;
+}
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.health-cards{
+flex-direction:column;
+}
+}

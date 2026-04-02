@@ -1,0 +1,49 @@
+.fd-root .topbar {
+  height: 70px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb; 
+  padding: 0 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.fd-root .hospital-dropdown {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.fd-root .active-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* 🔥 IMPORTANT */
+.fd-root .active-toggle.on {
+  background: #22c55e;
+  color: white;
+}
+
+.fd-root .active-toggle.off {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.fd-root .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: white;
+}

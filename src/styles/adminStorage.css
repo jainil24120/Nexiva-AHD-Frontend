@@ -1,0 +1,119 @@
+.admin-main{
+padding:30px;
+background:#f1f5f9;
+min-height:100vh;
+flex:1;
+color:#111827;
+}
+
+/* Title */
+
+.admin-main h1{
+font-size:26px;
+font-weight:600;
+color:#111827;
+margin-bottom:20px;
+}
+
+
+/* Cards */
+
+.storage-cards{
+display:flex;
+gap:20px;
+margin:20px 0;
+flex-wrap:wrap;
+}
+
+.storage-card{
+background:#ffffff;
+padding:20px;
+border-radius:10px;
+width:220px;
+box-shadow:0 2px 8px rgba(0,0,0,0.06);
+}
+
+.storage-card p{
+color:#475569;
+font-size:14px;
+margin-bottom:6px;
+}
+
+.storage-card h2{
+font-size:24px;
+color:#111827;
+font-weight:600;
+}
+
+
+/* Storage bar */
+
+.storage-bar-box{
+background:#ffffff;
+padding:20px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.06);
+margin-top:20px;
+}
+
+.storage-bar-box h3{
+color:#111827;
+}
+
+.storage-bar{
+width:100%;
+height:12px;
+background:#e2e8f0;
+border-radius:10px;
+margin:15px 0;
+}
+
+.storage-fill{
+height:100%;
+width:20%;
+background:#3b82f6;
+border-radius:10px;
+}
+
+.storage-bar-box p{
+color:#475569;
+}
+
+
+/* Table */
+
+.storage-table{
+background:#ffffff;
+padding:20px;
+border-radius:10px;
+margin-top:20px;
+box-shadow:0 2px 8px rgba(0,0,0,0.06);
+}
+
+.storage-table h3{
+color:#111827;
+margin-bottom:10px;
+}
+
+.storage-table table{
+width:100%;
+border-collapse:collapse;
+}
+
+.storage-table th{
+background:#f1f5f9;
+color:#111827;
+padding:12px;
+text-align:left;
+font-weight:600;
+}
+
+.storage-table td{
+padding:12px;
+border-top:1px solid #e2e8f0;
+color:#334155;
+}
+
+.storage-table tr:hover{
+background:#f8fafc;
+}

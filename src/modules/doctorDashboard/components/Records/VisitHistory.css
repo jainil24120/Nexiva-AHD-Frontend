@@ -1,0 +1,32 @@
+.fd-root .visit-container {
+  padding: 20px;
+}
+
+.fd-root .visit-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.fd-root .visit-table th,
+.fd-root .visit-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.fd-root .visit-table th {
+  background-color: #f4f4f4;
+}
+
+.fd-root .create-btn,
+.fd-root .back-btn {
+  padding: 8px 15px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+/* ✅ GLOBAL FIX */
+.fd-root button {
+  margin: 0 5px;
+}

@@ -1,0 +1,149 @@
+/* SIDEBAR */
+.admin-sidebar{
+width:240px;
+height:100vh;
+position:fixed;
+top:0;
+left:0;
+
+background:#0b1220; /* 🔥 deep clean dark */
+color:white;
+
+display:flex;
+flex-direction:column;
+padding:22px 18px;
+
+border-right:1px solid rgba(255,255,255,0.05);
+}
+
+/* HEADER */
+.sidebar-header{
+display:flex;
+align-items:center;
+gap:10px;
+margin-bottom: 90px;
+}
+
+/* LOGO */
+.sidebar-header img{
+width:40px;
+height:40px;
+object-fit:contain;
+border-radius: 25%;
+}
+
+/* TEXT */
+.sidebar-header h2{
+font-size:20px;
+font-weight:600;
+color:#e5e7eb;
+}
+
+/* NAV */
+.admin-nav{
+display:flex;
+flex-direction:column;
+gap:8px;
+flex:1;
+}
+
+/* LINK */
+.admin-nav a{
+display:flex;
+align-items:center;
+gap:10px;
+
+text-decoration:none;
+color:#94a3b8;
+
+padding:10px 12px;
+border-radius:8px;
+
+font-size:16px;
+font-weight:500;
+
+transition:all 0.18s ease;
+}
+
+/* HOVER */
+.admin-nav a:hover{
+background:#111827;
+color:#e5e7eb;
+}
+
+/* ACTIVE */
+.admin-nav .active{
+background:#085adf;
+color:white;
+}
+
+/* SMALL LEFT LINE (clean indicator) */
+.admin-nav .active::before{
+content:"";
+width:3px;
+height:60%;
+background:#00ff15;
+border-radius:3px;
+margin-right:6px;
+}
+
+/* DISABLED */
+.disabled-link{
+color:#475569;
+cursor:not-allowed;
+}
+
+.disabled-link:hover{
+background:none !important;
+color:#475569;
+}
+
+/* LOGOUT */
+.admin-logout-btn{
+margin-top:auto;
+
+background:#ef4444;
+border:none;
+
+padding:10px;
+border-radius:8px;
+
+color:white;
+font-size:14px;
+font-weight:500;
+
+cursor:pointer;
+transition:0.2s;
+}
+
+/* HOVER */
+.admin-logout-btn:hover{
+background:#dc2626;
+}
+
+/* SHARED ERROR */
+.admin-error {
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #dc2626;
+  padding: 12px 18px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* SHARED LOADER */
+.admin-loader {
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 16px;
+  color: #6366f1;
+  font-weight: 600;
+  animation: adminPulse 1.2s ease-in-out infinite;
+}
+
+@keyframes adminPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
